@@ -1,0 +1,11 @@
+{
+  "id": "probe",
+  "name": "Probe",
+  "repo": "its-ash/probe",
+  "package": "com.itsash.probe",
+  "tagline": "Complete mobile hardware and sensor diagnostic suite with guided Pass/Fail tests.",
+  "description": "Probe tests every sensor and hardware subsystem on your Android phone with a clean guided checklist: dead pixels, full-screen touch grid, multi-touch, stereo speakers, call earpiece, live microphone dBFS, vibration motor, LED flashlight, volume keys, accelerometer, gyroscope, magnetometer, proximity, ambient light, barometer, Camera2 modules, battery health, NFC, GPS and Widevine L1 DRM.",
+  "category": "Tools",
+  "icon": "assets/icon/logo-1024.png",
+  "homepage": "https://probe.itsash.in/"
+}
