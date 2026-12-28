@@ -33,7 +33,7 @@ class _HomeScreenState extends State<HomeScreen> {
       index: _tab,
       onChanged: (i) => setState(() => _tab = i),
       appBar: UiAppBar(
-        title: _tab == 0 ? 'Probe' : _items[_tab].label,
+        title: _tab == 0 ? 'Device Test' : _items[_tab].label,
         actions: [
           UiIconButton(
             Icons.settings_rounded,

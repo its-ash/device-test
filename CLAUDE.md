@@ -1,4 +1,4 @@
-# Probe (package: probe / com.itsash.probe)
+# Device Test (package: probe / com.itsash.probe)
 
 Interactive Pass/Fail mobile hardware and sensor diagnostic tester.
 

@@ -27,7 +27,7 @@ class SettingsScreen extends StatelessWidget {
           UiGap(UiSpace.lg),
           UiAppearanceSection(),
           UiGap(UiSpace.lg),
-          UiUpdateSection(storeId: 'probe'),
+          UiUpdateSection(storeId: 'device-test'),
         ],
       ),
     );

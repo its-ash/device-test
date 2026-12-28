@@ -1,8 +1,8 @@
-# Probe
+# Device Test
 
 Complete mobile hardware and sensor diagnostic suite for Android.
 
-[Website](https://probe.itsash.in/) · [Download APK](https://github.com/its-ash/probe/releases/latest/download/probe.apk) · [Ash Store](https://store.itsash.in/)
+[Website](https://device-test.itsash.in/) · [Download APK](https://github.com/its-ash/device-test/releases/latest/download/device-test.apk) · [Ash Store](https://store.itsash.in/)
 
 ## Features
 
@@ -12,7 +12,7 @@ Complete mobile hardware and sensor diagnostic suite for Android.
 
 ## Install
 
-Download [`probe.apk`](https://github.com/its-ash/probe/releases/latest/download/probe.apk) or install from [Ash Store](https://store.itsash.in/).
+Download [`device-test.apk`](https://github.com/its-ash/device-test/releases/latest/download/device-test.apk) or install from [Ash Store](https://store.itsash.in/).
 
 ## Develop
 

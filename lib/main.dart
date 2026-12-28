@@ -22,7 +22,7 @@ class ProbeApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return UiApp(
-      title: 'Probe',
+      title: 'Device Test',
       home: HomeScreen(controller: controller),
     );
   }
